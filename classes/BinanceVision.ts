@@ -85,7 +85,7 @@ const FETCH_CANDLES_FN = async (symbol: string, interval: string, since: number,
     }
     startTime = rows[rows.length - 1][0] + step;
   }
-  console.log(`BinanceVision ${symbol} ${interval}: ${candles.length} candles ${new Date(since).toISOString()} .. ${new Date(until).toISOString()}`);
+  // console.log(`BinanceVision ${symbol} ${interval}: ${candles.length} candles ${new Date(since).toISOString()} .. ${new Date(until).toISOString()}`);
   return candles;
 };
 
