@@ -15,6 +15,7 @@ import {
   SessionBacktest,
   Log,
 } from "backtest-kit";
+import { setup } from "@backtest-kit/mongo";
 
 {
   Dump.useMarkdown();
@@ -59,3 +60,5 @@ import {
   Markdown.useDummy();
   Log.useJsonl();
 }
+
+setup();

@@ -5,6 +5,7 @@ import {
   setConfig,
 } from "backtest-kit";
 import { errorData, getErrorMessage } from "functools-kit";
+import { waitForInit } from "@backtest-kit/mongo";
 
 const ROOT_PATH_SYMBOL = Symbol.for("root_path");
 
@@ -26,3 +27,7 @@ listenError((error) => {
     message: getErrorMessage(error),
   });
 });
+
+export default async () => {
+  await waitForInit();
+}
